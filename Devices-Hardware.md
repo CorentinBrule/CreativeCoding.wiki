@@ -3,6 +3,19 @@ Une des premières envies a été d'utiliser une liseuse au sein du project. Le 
 ## Appareil disponible :
 https://www.icarusreader.com/Icarus-Illumina
 
-## Références 
+### particularités :
+* os android -> possiblité de faire des applications android avec Processing (voir expérimentations).
+* navigateur web -> le navigateur web installer d'origine ne supporte pas javascript, j'utliserais donc firefox.
+
+## Références :
 * http://www.recyclism.com/kindleglitcher.php
 * http://www.kingcosmonaut.de/56brokenkindlescreens/
+
+## Expérimentation : 
+* navigation sur le site giphy :
+   * problème de navigation écran tactile : scroll, click...
+   * instabilité de la lecture des gifs
+   * crash du navigateur fréquents
+* intéractivité avec P5JS : 
+   * fréquence de rafréchissement de l'écran ou de l'animation trop lente
+   * delais entre pression écran et réaction trop long
