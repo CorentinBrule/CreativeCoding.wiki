@@ -17,5 +17,10 @@ https://www.icarusreader.com/Icarus-Illumina
    * instabilité de la lecture des gifs
    * crash du navigateur fréquents
 * intéractivité avec P5JS : 
-   * fréquence de rafréchissement de l'écran ou de l'animation trop lente
+   * fréquence de rafraîchissement de l'écran ou de l'animation trop lente
    * delais entre pression écran et réaction trop long
+* lecture vidéo : https://www.youtube.com/watch?v=VFBYJNAapyk 
+   * meilleure fluidité avec vlc que youtube dans firefox.
+   * fréquence de rafraîchissement de l'écran irrégulière mais proche de 3Hz
+   * quantification des valeurs et rafraîchissement par quanta
+   * lecture de l'action simple quand les plans sont fixes
