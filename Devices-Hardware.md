@@ -14,8 +14,8 @@ https://www.icarusreader.com/Icarus-Illumina
 ## Expérimentation : 
 * navigation sur le site giphy :
    * problème de navigation écran tactile : scroll, click...
-   * instabilité de la lecture des gifs
-   * crash du navigateur fréquents
+   * **instabilité de la lecture des gifs**
+   * **crash du navigateur fréquents**
 * interactivité avec P5JS : 
    * fréquence de rafraîchissement de l'écran ou de l'animation trop lente
    * délais entre pression écran et réaction trop long
