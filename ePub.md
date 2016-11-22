@@ -1,0 +1,16 @@
+# le format : 
+le .EPUB est le format ouvert et standard pour les livres électroniques. 
+## Il permet  : 
+* le recalibrage fluide du texte en fonction de la dimension de l'écran.
+* possibilité à l'utilisateur de modifier les polices et leur taille.
+* possibilité de signets, de mise en surbrillance et de notes.
+## la structure des fichiers comprend : 
+* le contenu textuel en HTML5.
+* les métadonnées et tables des matières en XML.
+* les styles en CSS
+* les images, son, vidéos
+* les typographies.
+
+# les expérimentations : 
+j'ai travaillé avec Pandoc pour les conversions HTML+CSS+Font -> .epub . Puis retoucher les fichiers avec Sigil.
+Pour un teste rapide de typographie et mise en page, je suis parti d'une version epub d'un spéciment de font libre (L'Eve Future). La conversion à fonctionné. L'epub est lisible avec la version desktop de FBreader. Mais avec la version android (sur mobile et liseuse), ce sont les typographies par défaut qui sont affichées. Les autres styles CSS standard ont fonctionnés (à part "collumn" mais c'était à prévoir).
